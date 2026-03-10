@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Precision Auto Diagnostics & Repair — Sacramento, CA</title>
+  <meta name="description" content="Learn about Precision Auto Diagnostics & Repair — Sacramento's trusted ASE-certified auto repair shop since 2011. Transparent pricing, digital inspections, and expert service." />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    .fade-up { opacity: 0; transform: translateY(28px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .fade-in { opacity: 0; transition: opacity 0.6s ease; }
+    .fade-up.visible, .fade-in.visible { opacity: 1; transform: none; }
+  </style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar__inner">
+      <div class="topbar__left">
+        <div class="topbar__item">
+          <svg class="topbar__icon" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          <a href="tel:+19169274126">+1 (916) 927-4126</a>
+        </div>
+        <div class="topbar__item">
+          <svg class="topbar__icon" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm.5 14.5H11v-6h1.5v6zm0-8H11V7h1.5v1.5z"/></svg>
+          <span>Mon–Sat 8h–17h, Sun Closed</span>
+        </div>
+      </div>
+      <div class="topbar__social">
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a href="https://x.com" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <a href="https://yelp.com" target="_blank" rel="noopener" aria-label="Yelp"><svg viewBox="0 0 24 24"><path d="M21.111 18.226c-.141.969-2.119 3.483-3.029 3.847-.311.124-.611.094-.85-.09l-4.242-3.041c-.264-.188-.31-.333-.293-.437.017-.1.108-.247.436-.363l.87-.302c1.215-.424 2.02-.705 2.02-.705.63-.22.892-.878.592-1.468l-1.2-2.355c-.174-.332-.055-.74.267-.932l3.32-1.978c.3-.178.645-.144.857.085.702.773 1.652 3.596 1.252 5.74z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container">
+    <nav class="nav">
+      <a href="index.html" class="nav__logo">
+        <svg class="nav__logo-icon" viewBox="0 0 24 24"><path d="M13.78 15.3L19.78 21.3L21.89 19.14L15.89 13.14C16.58 11.91 16.87 10.44 16.54 8.93C16.04 6.64 14.12 4.86 11.8 4.5C8.72 4.02 6.12 6.28 6.12 9.24C6.12 11.36 7.41 13.18 9.26 13.96L7.5 15.71L5.5 13.71L4.09 15.12L7.5 18.53L9.5 16.53L11.5 18.53L13.5 16.53L11.38 14.41C12.27 14.22 13.09 13.84 13.78 15.3ZM9.12 9.24C9.12 7.57 10.47 6.22 12.14 6.22C13.81 6.22 15.16 7.57 15.16 9.24C15.16 10.91 13.81 12.26 12.14 12.26C10.47 12.26 9.12 10.91 9.12 9.24Z"/></svg>
+        <div class="nav__logo-text">Precision<br><span>Auto Repair</span></div>
+      </a>
+      <ul class="nav__menu">
+        <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+        <li class="nav__item">
+          <span class="nav__link active">About Us <svg class="nav__chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          <div class="nav__dropdown">
+            <a href="about.html">About Us</a>
+            <a href="about.html#certifications">Certifications</a>
+            <a href="about.html#team">Our Team</a>
+          </div>
+        </li>
+        <li class="nav__item">
+          <span class="nav__link">Our Services <svg class="nav__chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          <div class="nav__dropdown">
+            <a href="services.html#brake-repair">Brake Repair & Replacement</a>
+            <a href="services.html#engine-diagnostics">Engine Diagnostics</a>
+            <a href="services.html#transmission">Transmission Service & Repair</a>
+            <a href="services.html#ac-heating">Air Conditioning & Heating</a>
+            <a href="services.html#suspension">Suspension & Steering</a>
+            <a href="services.html#oil-change">Oil Change & Maintenance</a>
+          </div>
+        </li>
+        <li class="nav__item"><a href="contact.html" class="nav__link nav__link--contact">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-outline-navy nav__cta">Request Service</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </nav>
+    <div class="nav__mobile" id="mobileNav">
+      <a href="index.html" class="nav__mobile-link">Home</a>
+      <div class="nav__mobile-services-toggle" id="servicesToggle">Our Services <svg class="nav__chevron" viewBox="0 0 24 24" style="width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;transition:transform 0.2s"><polyline points="6 9 12 15 18 9"/></svg></div>
+      <div class="nav__mobile-sub" id="mobileServicesSub">
+        <a href="services.html#brake-repair">Brake Repair & Replacement</a>
+        <a href="services.html#engine-diagnostics">Engine Diagnostics</a>
+        <a href="services.html#transmission">Transmission Service & Repair</a>
+        <a href="services.html#ac-heating">Air Conditioning & Heating</a>
+        <a href="services.html#suspension">Suspension & Steering</a>
+        <a href="services.html#oil-change">Oil Change & Maintenance</a>
+      </div>
+      <a href="about.html" class="nav__mobile-link">About Us</a>
+      <a href="contact.html" class="nav__mobile-link">Contact</a>
+      <div class="nav__mobile-phone"><a href="tel:+19169274126">Call Now — +1 (916) 927-4126</a></div>
+    </div>
+  </div>
+</header>
+
+<!-- PAGE BANNER -->
+<section class="page-banner">
+  <img src="images/banner02.jpg" alt="Auto repair shop interior" class="page-banner__bg" />
+  <div class="page-banner__overlay"></div>
+  <div class="container">
+    <div class="page-banner__content">
+      <h1 class="page-banner__title">About Us</h1>
+      <div class="page-banner__breadcrumb">
+        <a href="index.html">Home</a><span>›</span><span>About Us</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT STORY -->
+<section class="section-py about-story">
+  <div class="container">
+    <div class="about-story__grid">
+      <div class="fade-in">
+        <img src="images/about01.jpg" alt="Precision Auto Repair team serving Sacramento" class="about-story__img" loading="lazy" />
+      </div>
+      <div class="fade-up">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">Precision Auto Diagnostics & Repair</h2>
+        <p>Precision Auto Diagnostics & Repair is a trusted Sacramento auto repair shop providing modern diagnostics and dependable repairs for drivers and small business fleets. Our ASE-certified technicians use advanced diagnostic tools and transparent pricing to identify issues quickly and recommend the right repairs.</p>
+        <p>Since 2011, we have focused on reliable service, clear communication, and efficient turnaround so customers can keep their vehicles running safely and smoothly. We serve individual drivers, delivery fleets, construction companies, and small businesses throughout the Sacramento area.</p>
+        <p>What sets us apart is our commitment to transparency — every vehicle gets a digital inspection report with photos so you can see exactly what needs attention before we begin any work. No surprises, no pressure.</p>
+        <div style="display:flex;gap:16px;margin-top:28px;flex-wrap:wrap;">
+          <a href="contact.html" class="btn btn-primary">Request Service</a>
+          <a href="services.html" class="btn btn-outline-navy">View Services</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="container">
+    <div class="stats__divider">
+      <div class="stats__item fade-up">
+        <span class="stats__number" data-count="15" data-suffix="+">0+</span>
+        <span class="stats__label">Years of Experience</span>
+      </div>
+      <div class="stats__item fade-up">
+        <span class="stats__number" data-count="8" data-suffix="">0</span>
+        <span class="stats__label">Expert Technicians</span>
+      </div>
+      <div class="stats__item fade-up">
+        <span class="stats__number" data-count="12000" data-suffix="+">0+</span>
+        <span class="stats__label">Vehicles Serviced</span>
+      </div>
+      <div class="stats__item fade-up">
+        <span class="stats__number" data-count="98" data-suffix="%">0%</span>
+        <span class="stats__label">Customer Satisfaction</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section-py about-certs">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:48px;" class="fade-up">
+      <span class="section-label">Our Credentials</span>
+      <h2 class="section-title">Certifications & Standards</h2>
+      <p class="section-subtitle" style="margin:0 auto;">We hold the industry's highest certifications so you can trust every repair we perform.</p>
+    </div>
+    <div class="about-certs__grid">
+      <div class="cert-card fade-up">
+        <div class="cert-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2L3 7l9 5 9-5-9-5zM3 17l9 5 9-5M3 12l9 5 9-5"/></svg>
+        </div>
+        <h3 class="cert-card__title">ASE Certification</h3>
+        <p class="cert-card__text">All our technicians hold National Institute for Automotive Service Excellence (ASE) certifications — the gold standard of professional auto repair.</p>
+      </div>
+      <div class="cert-card fade-up">
+        <div class="cert-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 class="cert-card__title">CA BAR Licensed</h3>
+        <p class="cert-card__text">We hold a valid California Bureau of Automotive Repair license, ensuring compliance with all state regulations for consumer protection.</p>
+      </div>
+      <div class="cert-card fade-up">
+        <div class="cert-card__icon">
+          <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+        </div>
+        <h3 class="cert-card__title">EPA Section 609</h3>
+        <p class="cert-card__text">Our technicians are EPA Section 609 certified for automotive refrigerant handling, ensuring environmentally responsible AC service.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="section-py team">
+  <div class="container">
+    <div class="team__header fade-up">
+      <span class="section-label">Our People</span>
+      <h2 class="section-title">Meet the Team</h2>
+      <p class="section-subtitle">Our certified technicians bring expertise, honesty, and care to every vehicle they work on.</p>
+    </div>
+    <div class="team__grid">
+      <div class="team-card fade-up">
+        <div class="team-card__img-wrap">
+          <img src="images/team01.jpg" alt="Auto technician at Precision Auto Sacramento" loading="lazy" />
+        </div>
+        <div class="team-card__name">Lead Technician</div>
+        <div class="team-card__role">ASE Master Technician</div>
+      </div>
+      <div class="team-card fade-up">
+        <div class="team-card__img-wrap">
+          <img src="images/team02.jpg" alt="Diagnostic specialist at Precision Auto" loading="lazy" />
+        </div>
+        <div class="team-card__name">Diagnostic Specialist</div>
+        <div class="team-card__role">Engine & Electrical Systems</div>
+      </div>
+      <div class="team-card fade-up">
+        <div class="team-card__img-wrap">
+          <img src="images/team03.jpg" alt="Brake and suspension technician Sacramento" loading="lazy" />
+        </div>
+        <div class="team-card__name">Brake & Suspension Tech</div>
+        <div class="team-card__role">Suspension Specialist</div>
+      </div>
+      <div class="team-card fade-up">
+        <div class="team-card__img-wrap">
+          <img src="images/team04.jpg" alt="Transmission technician at Precision Auto" loading="lazy" />
+        </div>
+        <div class="team-card__name">Transmission Specialist</div>
+        <div class="team-card__role">Drivetrain Technician</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container">
+    <div class="testimonials__header fade-up">
+      <div class="testimonials__stars">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <h2 class="section-title">What Our Customers Say</h2>
+      <p class="testimonials__sub">Trusted by Sacramento drivers since 2011</p>
+    </div>
+    <div class="testimonials__grid">
+      <div class="testimonial-card fade-up">
+        <div class="testimonial-card__stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="testimonial-card__text">"Been coming here for three years. Always honest, always fair. They show me the problem on camera before doing anything. That level of transparency is rare."</p>
+        <div class="testimonial-card__author"><div class="testimonial-card__avatar">J</div><div><div class="testimonial-card__name">James P.</div><div class="testimonial-card__city">Citrus Heights, CA ★★★★★</div></div></div>
+      </div>
+      <div class="testimonial-card fade-up">
+        <div class="testimonial-card__stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="testimonial-card__text">"My AC went out in July. They diagnosed it quickly, explained the issue clearly, and had me back on the road with working AC the same day. Great experience."</p>
+        <div class="testimonial-card__author"><div class="testimonial-card__avatar">S</div><div><div class="testimonial-card__name">Sandra M.</div><div class="testimonial-card__city">North Highlands, CA ★★★★★</div></div></div>
+      </div>
+      <div class="testimonial-card fade-up">
+        <div class="testimonial-card__stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="testimonial-card__text">"Precision Auto is our go-to shop for all four of our company vans. Reliable, quick, and the digital inspection reports make fleet management much easier."</p>
+        <div class="testimonial-card__author"><div class="testimonial-card__avatar">T</div><div><div class="testimonial-card__name">Tom H.</div><div class="testimonial-card__city">Sacramento, CA ★★★★★</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <img src="images/cta01.jpg" alt="Auto repair background" class="cta-banner__bg" />
+  <div class="cta-banner__overlay"></div>
+  <div class="container">
+    <div class="cta-banner__inner fade-up">
+      <div>
+        <span class="section-label cta-banner__label">Sacramento's Trusted Shop Since 2011</span>
+        <h2 class="cta-banner__title">We strive for excellence in everything we do.</h2>
+      </div>
+      <div class="cta-banner__buttons">
+        <a href="contact.html" class="btn btn-primary">Request Service</a>
+        <a href="services.html" class="btn btn-outline-white">View Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__img-col">
+      <img src="images/footer01.jpg" alt="Precision Auto technician" class="footer__img" />
+    </div>
+    <div class="footer__main">
+      <div class="footer__logo">
+        <svg class="footer__logo-icon" viewBox="0 0 24 24"><path d="M13.78 15.3L19.78 21.3L21.89 19.14L15.89 13.14C16.58 11.91 16.87 10.44 16.54 8.93C16.04 6.64 14.12 4.86 11.8 4.5C8.72 4.02 6.12 6.28 6.12 9.24C6.12 11.36 7.41 13.18 9.26 13.96L7.5 15.71L5.5 13.71L4.09 15.12L7.5 18.53L9.5 16.53L11.5 18.53L13.5 16.53L11.38 14.41C12.27 14.22 13.09 13.84 13.78 15.3ZM9.12 9.24C9.12 7.57 10.47 6.22 12.14 6.22C13.81 6.22 15.16 7.57 15.16 9.24C15.16 10.91 13.81 12.26 12.14 12.26C10.47 12.26 9.12 10.91 9.12 9.24Z"/></svg>
+        <div class="footer__logo-text">Precision <span>Auto Repair</span></div>
+      </div>
+      <p class="footer__desc">Trusted Sacramento auto repair shop providing modern diagnostics and dependable repairs for drivers and fleets since 2011.</p>
+      <nav class="footer__nav">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer__hours">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm.5 14.5H11v-6h1.5v6zm0-8H11V7h1.5v1.5z"/></svg>
+        <span>Opening hours: Mon–Sat 8h–17h, Sun Closed</span>
+      </div>
+    </div>
+    <div class="footer__form-col">
+      <div class="footer__form-title">Request Service</div>
+      <form action="https://formsubmit.co/roccify@gmail.com" method="POST" class="footer__form">
+        <input type="hidden" name="_next" value="thank-you.html" />
+        <input type="hidden" name="_subject" value="New Service Request — Precision Auto" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="text" name="name" class="footer__input" placeholder="Your name ... *" required />
+        <input type="email" name="email" class="footer__input" placeholder="Insert your email ... *" required />
+        <input type="tel" name="phone" class="footer__input" placeholder="Phone number" />
+        <textarea name="message" class="footer__input" rows="3" placeholder="Describe your vehicle issue ..." style="resize:none;"></textarea>
+        <button type="submit" class="footer__submit">Request Service</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="footer__bottom-inner">
+      <span>© <span class="current-year"></span> Precision Auto Diagnostics & Repair. All rights reserved.</span>
+      <span>·</span>
+      <span>Website by <a href="https://www.siteforgeonline.com" target="_blank" rel="noopener">SiteForge</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-phone-bar" id="mobilePhoneBar">
+  <a href="tel:+19169274126">📞 Call Now — +1 (916) 927-4126</a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

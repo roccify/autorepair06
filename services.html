@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto Repair Services | Precision Auto Diagnostics & Repair — Sacramento, CA</title>
+  <meta name="description" content="Brake repair, engine diagnostics, transmission service, AC repair, suspension, and oil changes in Sacramento CA. ASE-certified mechanics with same-day availability." />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    .fade-up { opacity: 0; transform: translateY(28px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .fade-in { opacity: 0; transition: opacity 0.6s ease; }
+    .fade-up.visible, .fade-in.visible { opacity: 1; transform: none; }
+  </style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar__inner">
+      <div class="topbar__left">
+        <div class="topbar__item">
+          <svg class="topbar__icon" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          <a href="tel:+19169274126">+1 (916) 927-4126</a>
+        </div>
+        <div class="topbar__item">
+          <svg class="topbar__icon" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm.5 14.5H11v-6h1.5v6zm0-8H11V7h1.5v1.5z"/></svg>
+          <span>Mon–Sat 8h–17h, Sun Closed</span>
+        </div>
+      </div>
+      <div class="topbar__social">
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a href="https://x.com" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <a href="https://yelp.com" target="_blank" rel="noopener" aria-label="Yelp"><svg viewBox="0 0 24 24"><path d="M21.111 18.226c-.141.969-2.119 3.483-3.029 3.847-.311.124-.611.094-.85-.09l-4.242-3.041c-.264-.188-.31-.333-.293-.437.017-.1.108-.247.436-.363l.87-.302c1.215-.424 2.02-.705 2.02-.705.63-.22.892-.878.592-1.468l-1.2-2.355c-.174-.332-.055-.74.267-.932l3.32-1.978c.3-.178.645-.144.857.085.702.773 1.652 3.596 1.252 5.74z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container">
+    <nav class="nav">
+      <a href="index.html" class="nav__logo">
+        <svg class="nav__logo-icon" viewBox="0 0 24 24"><path d="M13.78 15.3L19.78 21.3L21.89 19.14L15.89 13.14C16.58 11.91 16.87 10.44 16.54 8.93C16.04 6.64 14.12 4.86 11.8 4.5C8.72 4.02 6.12 6.28 6.12 9.24C6.12 11.36 7.41 13.18 9.26 13.96L7.5 15.71L5.5 13.71L4.09 15.12L7.5 18.53L9.5 16.53L11.5 18.53L13.5 16.53L11.38 14.41C12.27 14.22 13.09 13.84 13.78 15.3ZM9.12 9.24C9.12 7.57 10.47 6.22 12.14 6.22C13.81 6.22 15.16 7.57 15.16 9.24C15.16 10.91 13.81 12.26 12.14 12.26C10.47 12.26 9.12 10.91 9.12 9.24Z"/></svg>
+        <div class="nav__logo-text">Precision<br><span>Auto Repair</span></div>
+      </a>
+      <ul class="nav__menu">
+        <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+        <li class="nav__item">
+          <span class="nav__link">About Us <svg class="nav__chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          <div class="nav__dropdown">
+            <a href="about.html">About Us</a>
+            <a href="about.html#certifications">Certifications</a>
+            <a href="about.html#team">Our Team</a>
+          </div>
+        </li>
+        <li class="nav__item">
+          <span class="nav__link active">Our Services <svg class="nav__chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          <div class="nav__dropdown">
+            <a href="services.html#brake-repair">Brake Repair & Replacement</a>
+            <a href="services.html#engine-diagnostics">Engine Diagnostics</a>
+            <a href="services.html#transmission">Transmission Service & Repair</a>
+            <a href="services.html#ac-heating">Air Conditioning & Heating</a>
+            <a href="services.html#suspension">Suspension & Steering</a>
+            <a href="services.html#oil-change">Oil Change & Maintenance</a>
+          </div>
+        </li>
+        <li class="nav__item"><a href="contact.html" class="nav__link nav__link--contact">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-outline-navy nav__cta">Request Service</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </nav>
+    <div class="nav__mobile" id="mobileNav">
+      <a href="index.html" class="nav__mobile-link">Home</a>
+      <div class="nav__mobile-services-toggle" id="servicesToggle">Our Services <svg class="nav__chevron" viewBox="0 0 24 24" style="width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;transition:transform 0.2s"><polyline points="6 9 12 15 18 9"/></svg></div>
+      <div class="nav__mobile-sub" id="mobileServicesSub">
+        <a href="services.html#brake-repair">Brake Repair & Replacement</a>
+        <a href="services.html#engine-diagnostics">Engine Diagnostics</a>
+        <a href="services.html#transmission">Transmission Service & Repair</a>
+        <a href="services.html#ac-heating">Air Conditioning & Heating</a>
+        <a href="services.html#suspension">Suspension & Steering</a>
+        <a href="services.html#oil-change">Oil Change & Maintenance</a>
+      </div>
+      <a href="about.html" class="nav__mobile-link">About Us</a>
+      <a href="contact.html" class="nav__mobile-link">Contact</a>
+      <div class="nav__mobile-phone"><a href="tel:+19169274126">Call Now — +1 (916) 927-4126</a></div>
+    </div>
+  </div>
+</header>
+
+<!-- PAGE BANNER -->
+<section class="page-banner">
+  <img src="images/banner01.jpg" alt="Auto repair shop Sacramento" class="page-banner__bg" />
+  <div class="page-banner__overlay"></div>
+  <div class="container">
+    <div class="page-banner__content">
+      <h1 class="page-banner__title">Our Services</h1>
+      <div class="page-banner__breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Our Services</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES INTRO -->
+<section style="background:#fff;padding:60px 0 40px;">
+  <div class="container" style="text-align:center;">
+    <span class="section-label">What We Offer</span>
+    <h2 class="section-title" style="margin:0 auto 14px;">Take care of your car — and your car will take care of you.</h2>
+    <p class="section-subtitle" style="margin:0 auto;">Our ASE-certified technicians use advanced diagnostic equipment and manufacturer-recommended procedures to deliver precise, reliable repairs for every make and model.</p>
+  </div>
+</section>
+
+<!-- SERVICE DETAILS -->
+<section class="services-list">
+
+  <!-- BRAKE REPAIR -->
+  <div id="brake-repair" class="service-detail">
+    <div class="container">
+      <div class="service-detail__grid fade-up">
+        <img src="images/service01.jpg" alt="Brake repair and replacement Sacramento CA" class="service-detail__img" loading="lazy" />
+        <div>
+          <span class="section-label service-detail__label">Safety Critical</span>
+          <h2 class="section-title service-detail__title">Brake Repair & Replacement</h2>
+          <p class="service-detail__text">Our brake service includes full inspections, brake pad and rotor replacement, caliper servicing, brake fluid flushing, and ABS diagnostics. Using manufacturer-recommended components and proper torque specifications, our technicians ensure your braking system performs reliably in city traffic and highway conditions.</p>
+          <div class="service-detail__problems">
+            <div class="service-detail__problems-title">Common Signs You Need This Service</div>
+            <ul>
+              <li>Squealing or grinding noises while braking</li>
+              <li>Soft or spongy brake pedal feel</li>
+              <li>Vehicle pulling to one side when braking</li>
+            </ul>
+          </div>
+          <div class="service-detail__benefits">
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Restored braking performance</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Reduced brake component wear</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Reliable stopping in heavy traffic</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Same-day service available</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Request Brake Service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ENGINE DIAGNOSTICS -->
+  <div id="engine-diagnostics" class="service-detail" style="background:#f5f6f8;">
+    <div class="container">
+      <div class="service-detail__grid service-detail__grid--reverse fade-up">
+        <img src="images/service02.jpg" alt="Engine diagnostics and check engine light Sacramento" class="service-detail__img" loading="lazy" />
+        <div>
+          <span class="section-label service-detail__label">Advanced Technology</span>
+          <h2 class="section-title service-detail__title">Engine Diagnostics</h2>
+          <p class="service-detail__text">When warning lights or engine performance issues appear, our technicians use professional diagnostic scanners and testing equipment to identify the exact cause. We analyze sensor data, error codes, and system performance to provide a clear repair plan and avoid unnecessary part replacements.</p>
+          <div class="service-detail__problems">
+            <div class="service-detail__problems-title">Common Signs You Need This Service</div>
+            <ul>
+              <li>Check engine light is on</li>
+              <li>Rough idling or engine stalling</li>
+              <li>Poor fuel economy or performance</li>
+            </ul>
+          </div>
+          <div class="service-detail__benefits">
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Accurate problem identification</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Prevents unnecessary repairs</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Improved engine reliability</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Digital report with photos</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Schedule Diagnostics</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRANSMISSION -->
+  <div id="transmission" class="service-detail">
+    <div class="container">
+      <div class="service-detail__grid fade-up">
+        <img src="images/service03.jpg" alt="Transmission service and repair Sacramento CA" class="service-detail__img" loading="lazy" />
+        <div>
+          <span class="section-label service-detail__label">Domestic & Import</span>
+          <h2 class="section-title service-detail__title">Transmission Service & Repair</h2>
+          <p class="service-detail__text">Our transmission services include fluid changes, filter replacement, system diagnostics, solenoid testing, and repairs for both automatic and manual transmissions. We follow manufacturer specifications and use high-quality fluids to help extend transmission life and prevent costly breakdowns.</p>
+          <div class="service-detail__problems">
+            <div class="service-detail__problems-title">Common Signs You Need This Service</div>
+            <ul>
+              <li>Delayed or harsh gear shifting</li>
+              <li>Transmission fluid leaks</li>
+              <li>Vehicle slipping or not moving in gear</li>
+            </ul>
+          </div>
+          <div class="service-detail__benefits">
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Smooth, consistent shifting</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Reduced breakdown risk</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Improved driving performance</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Extended transmission life</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Request Service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AC & HEATING -->
+  <div id="ac-heating" class="service-detail" style="background:#f5f6f8;">
+    <div class="container">
+      <div class="service-detail__grid service-detail__grid--reverse fade-up">
+        <img src="images/service04.jpg" alt="Car AC and heating repair Sacramento" class="service-detail__img" loading="lazy" />
+        <div>
+          <span class="section-label service-detail__label">Year-Round Comfort</span>
+          <h2 class="section-title service-detail__title">Air Conditioning & Heating Repair</h2>
+          <p class="service-detail__text">We diagnose and repair automotive heating and air conditioning systems, including compressors, evaporators, condensers, and blower motors. Our technicians perform refrigerant recharge, leak detection, and electrical diagnostics to restore cabin comfort and proper airflow.</p>
+          <div class="service-detail__problems">
+            <div class="service-detail__problems-title">Common Signs You Need This Service</div>
+            <ul>
+              <li>Weak airflow or no cold air from vents</li>
+              <li>Strange odors from the air vents</li>
+              <li>Heater not producing warm air in winter</li>
+            </ul>
+          </div>
+          <div class="service-detail__benefits">
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Comfortable cabin year-round</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Improved defrost performance</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Proper HVAC system operation</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>EPA 609 certified service</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Request Service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUSPENSION -->
+  <div id="suspension" class="service-detail">
+    <div class="container">
+      <div class="service-detail__grid fade-up">
+        <img src="images/service05.jpg" alt="Suspension and steering repair Sacramento CA" class="service-detail__img" loading="lazy" />
+        <div>
+          <span class="section-label service-detail__label">Ride Quality</span>
+          <h2 class="section-title service-detail__title">Suspension & Steering Repair</h2>
+          <p class="service-detail__text">Our technicians inspect and repair shocks, struts, tie rods, ball joints, sway bars, and power steering systems. We identify worn components and restore proper suspension geometry so your vehicle drives smoothly and safely on city streets and highways.</p>
+          <div class="service-detail__problems">
+            <div class="service-detail__problems-title">Common Signs You Need This Service</div>
+            <ul>
+              <li>Uneven or rapid tire wear</li>
+              <li>Steering wheel vibration at speed</li>
+              <li>Clunking or rattling sounds over bumps</li>
+            </ul>
+          </div>
+          <div class="service-detail__benefits">
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Improved ride comfort</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Safer, more responsive steering</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Longer tire lifespan</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Same-day service available</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Request Service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OIL CHANGE -->
+  <div id="oil-change" class="service-detail" style="background:#f5f6f8;">
+    <div class="container">
+      <div class="service-detail__grid service-detail__grid--reverse fade-up">
+        <img src="images/service06.jpg" alt="Oil change and maintenance Sacramento CA" class="service-detail__img" loading="lazy" />
+        <div>
+          <span class="section-label service-detail__label">Routine Care</span>
+          <h2 class="section-title service-detail__title">Oil Change & Preventative Maintenance</h2>
+          <p class="service-detail__text">Our maintenance services include oil and filter changes, multi-point inspections, fluid top-offs, and checks of belts, hoses, and filters. By following manufacturer service intervals, we help keep vehicles reliable and reduce the risk of unexpected mechanical problems.</p>
+          <div class="service-detail__problems">
+            <div class="service-detail__problems-title">Common Signs You Need This Service</div>
+            <ul>
+              <li>Low or dirty engine oil (dark color)</li>
+              <li>Oil change mileage interval passed</li>
+              <li>Neglected maintenance schedule</li>
+            </ul>
+          </div>
+          <div class="service-detail__benefits">
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Extended engine life</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Reduced breakdown risk</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Improved fuel efficiency</div>
+            <div class="benefit-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Same-day service available</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Schedule Maintenance</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <img src="images/cta01.jpg" alt="Auto repair background" class="cta-banner__bg" />
+  <div class="cta-banner__overlay"></div>
+  <div class="container">
+    <div class="cta-banner__inner fade-up">
+      <div>
+        <span class="section-label cta-banner__label">Sacramento's Trusted Shop</span>
+        <h2 class="cta-banner__title">Ready to schedule your repair? Contact us today.</h2>
+      </div>
+      <div class="cta-banner__buttons">
+        <a href="contact.html" class="btn btn-primary">Request Service</a>
+        <a href="tel:+19169274126" class="btn btn-outline-white">Call Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__img-col">
+      <img src="images/footer01.jpg" alt="Precision Auto technician" class="footer__img" />
+    </div>
+    <div class="footer__main">
+      <div class="footer__logo">
+        <svg class="footer__logo-icon" viewBox="0 0 24 24"><path d="M13.78 15.3L19.78 21.3L21.89 19.14L15.89 13.14C16.58 11.91 16.87 10.44 16.54 8.93C16.04 6.64 14.12 4.86 11.8 4.5C8.72 4.02 6.12 6.28 6.12 9.24C6.12 11.36 7.41 13.18 9.26 13.96L7.5 15.71L5.5 13.71L4.09 15.12L7.5 18.53L9.5 16.53L11.5 18.53L13.5 16.53L11.38 14.41C12.27 14.22 13.09 13.84 13.78 15.3ZM9.12 9.24C9.12 7.57 10.47 6.22 12.14 6.22C13.81 6.22 15.16 7.57 15.16 9.24C15.16 10.91 13.81 12.26 12.14 12.26C10.47 12.26 9.12 10.91 9.12 9.24Z"/></svg>
+        <div class="footer__logo-text">Precision <span>Auto Repair</span></div>
+      </div>
+      <p class="footer__desc">Trusted Sacramento auto repair shop providing modern diagnostics and dependable repairs for drivers and small business fleets since 2011.</p>
+      <nav class="footer__nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer__hours">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm.5 14.5H11v-6h1.5v6zm0-8H11V7h1.5v1.5z"/></svg>
+        <span>Opening hours: Mon–Sat 8h–17h, Sun Closed</span>
+      </div>
+    </div>
+    <div class="footer__form-col">
+      <div class="footer__form-title">Request Service</div>
+      <form action="https://formsubmit.co/roccify@gmail.com" method="POST" class="footer__form">
+        <input type="hidden" name="_next" value="thank-you.html" />
+        <input type="hidden" name="_subject" value="New Service Request — Precision Auto" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="text" name="name" class="footer__input" placeholder="Your name ... *" required />
+        <input type="email" name="email" class="footer__input" placeholder="Insert your email ... *" required />
+        <input type="tel" name="phone" class="footer__input" placeholder="Phone number" />
+        <textarea name="message" class="footer__input" rows="3" placeholder="Describe your vehicle issue ..." style="resize:none;"></textarea>
+        <button type="submit" class="footer__submit">Request Service</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="footer__bottom-inner">
+      <span>© <span class="current-year"></span> Precision Auto Diagnostics & Repair. All rights reserved.</span>
+      <span>·</span>
+      <span>Website by <a href="https://www.siteforgeonline.com" target="_blank" rel="noopener">SiteForge</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-phone-bar" id="mobilePhoneBar">
+  <a href="tel:+19169274126">📞 Call Now — +1 (916) 927-4126</a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
